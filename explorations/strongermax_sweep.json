@@ -1,0 +1,27 @@
+[
+  {
+    "max_iters": ["3500"],
+    "n_layer": ["6"],
+    "n_kv_group": ["6"],
+    "n_head": ["6"],
+    "n_embd": ["384"],
+    "block_size":["256"],
+    "device": ["cuda"],
+    "dtype": ["bfloat16"],
+    "dataset": ["shakespeare_char"],
+    "use_rotary_embeddings": [false],
+    "use_abs_pos_embeddings": [true],
+    "compile": [false],
+    "softmax_variant_attn": ["strongermax"],
+    "strongermax_strength": ["2.719"],
+    "strongermax_divisor": ["256"],
+    "strongermax_use_xmax" : [true],
+    "strongermax_xmax_guess" : ["-50"],
+    "strongermax_overflow_recompute" : [true],
+    "softmax_io_logging" : [false],
+    "create_statistics" : [false],
+    "plot_statistics" : [false],
+    "statistic" : ["input_max"],
+    "strongermax_sum_to_1": [false]
+  }
+]
